@@ -53,14 +53,17 @@ st.markdown("""
         text-align: center;
         box-shadow: 0 4px 6px rgba(0,0,0,0.02);
     }
+    .metric-card, .metric-card * {
+        color: #0d47a1 !important;
+    }
     .metric-value {
         font-size: 1.8rem;
         font-weight: bold;
-        color: #0288d1;
+        color: #0288d1 !important;
     }
     .metric-label {
         font-size: 0.9rem;
-        color: #546e7a;
+        color: #546e7a !important;
         margin-top: 0.3rem;
     }
     
@@ -75,6 +78,9 @@ st.markdown("""
         border-right: 1px solid #ffe0b2;
         border-bottom: 1px solid #ffe0b2;
     }
+    .synthesis-card, .synthesis-card * {
+        color: #4e342e !important;
+    }
     
     .result-card {
         background-color: #f4f9f4;
@@ -86,6 +92,9 @@ st.markdown("""
         border-top: 1px solid #c8e6c9;
         border-right: 1px solid #c8e6c9;
         border-bottom: 1px solid #c8e6c9;
+    }
+    .result-card, .result-card * {
+        color: #1b5e20 !important;
     }
     
     /* Styling Quick-Fill Pills */
